@@ -1,0 +1,39 @@
+# Added for GitHub migration — do not commit secrets
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Added for GitHub migration — do not commit secrets
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Added for GitHub migration — do not commit secrets
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Added for GitHub migration — do not commit secrets
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+*.tfstate
+*.tfstate.*
+crash.log
